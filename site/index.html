@@ -21,31 +21,81 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": ["LocalBusiness", "ProfessionalService"],
-        "@id": "https://trackingplus.net/#business",
-        "name": "Tracking Plus",
-        "url": "https://trackingplus.net/",
-        "telephone": "+1-504-628-6900",
-        "image": "https://trackingplus.net/truckfleet.jpg",
-        "areaServed": ["Louisiana", "Mississippi", "Alabama", "Florida Panhandle", "United States"],
-        "description": "Tracking Plus provides fleet GPS, dash camera, fleet camera, telematics, Geotab, and GO Focus Plus installation with more than 20 years of GPS and camera installation experience.",
-        "knowsAbout": ["GPS installation", "Dash camera installation", "Fleet camera installation", "Telematics installation", "Geotab installation", "GO Focus Plus installation"]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://trackingplus.net/#business",
+      "name": "Tracking Plus",
+      "url": "https://trackingplus.net/",
+      "telephone": "+1-504-628-6900",
+      "image": "https://trackingplus.net/truckfleet.jpg",
+      "areaServed": [
+        "Louisiana",
+        "Mississippi",
+        "Alabama",
+        "Florida Panhandle"
+      ],
+      "description": "Tracking Plus provides fleet GPS, dash camera, fleet camera, telematics, Geotab, and GO Focus Plus installation with more than 20 years of GPS and camera installation experience.",
+      "knowsAbout": [
+        "GPS installation",
+        "Dash camera installation",
+        "Fleet camera installation",
+        "Telematics installation",
+        "Geotab installation",
+        "GO Focus Plus installation"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://trackingplus.net/#fleet-installation",
+      "name": "Fleet GPS, camera, and telematics installation",
+      "provider": {
+        "@id": "https://trackingplus.net/#business"
       },
-      {
-        "@type": "Service",
-        "@id": "https://trackingplus.net/#fleet-installation",
-        "name": "Fleet GPS, camera, and telematics installation",
-        "provider": {"@id": "https://trackingplus.net/#business"},
-        "areaServed": ["Louisiana", "Mississippi", "Alabama", "Florida Panhandle", "United States"],
-        "serviceType": ["Fleet GPS installation", "Fleet dash camera installation", "Fleet camera installation", "Telematics installation"],
-        "description": "Mobile fleet technology installation across Louisiana, Mississippi, Alabama, and the Florida Panhandle, expanding nationwide through qualified 1099 installers."
-      }
-    ]
-  }
+      "areaServed": [
+        "Louisiana",
+        "Mississippi",
+        "Alabama",
+        "Florida Panhandle"
+      ],
+      "serviceType": [
+        "Fleet GPS installation",
+        "Fleet dash camera installation",
+        "Fleet camera installation",
+        "Telematics installation"
+      ],
+      "description": "Mobile fleet technology installation across Louisiana, Mississippi, Alabama, and the Florida Panhandle, expanding nationwide through qualified 1099 installers."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://trackingplus.net/#website",
+      "url": "https://trackingplus.net/",
+      "name": "Tracking Plus",
+      "publisher": {
+        "@id": "https://trackingplus.net/#business"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://trackingplus.net/#webpage",
+      "url": "https://trackingplus.net/",
+      "name": "Tracking Plus | Telematics, GPS & Fleet Camera Installation",
+      "isPartOf": {
+        "@id": "https://trackingplus.net/#website"
+      },
+      "about": {
+        "@id": "https://trackingplus.net/#business"
+      },
+      "mainEntity": {
+        "@id": "https://trackingplus.net/#fleet-installation"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZP81NNN777"></script>
   <script>
@@ -68,7 +118,7 @@
         <a href="#platforms">Platforms</a>
         <a href="#coverage">Coverage</a>
         <a href="#benefits">Benefits</a>
-        <a href="/hiring-1099.html">1099 Hiring</a>
+        <a href="/hiring-1099">1099 Hiring</a>
         <a class="button" href="#quote">Request Quote</a>
       </nav>
     </div>
@@ -122,16 +172,16 @@
           <a class="logo-card" href="https://www.xirgo.com/" target="_blank" rel="noreferrer"><img src="logos/Xirgo.png" alt="Xirgo"></a>
           <a class="logo-card" href="https://www.zonarsystems.com/" target="_blank" rel="noreferrer"><img src="logos/Zonar.png" alt="Zonar"></a>
         </div><details class="platform-details"><summary>Explore installation support by platform</summary><div class="area-link-grid fade-in">
-          <a class='area-link-card' href="/geotab-installer-gulf-coast.html"><strong>Geotab Installer</strong><span>GO device and GO Focus Plus installation support.</span></a>
-          <a class='area-link-card' href="/samsara-installer-gulf-coast.html"><strong>Samsara Installer</strong><span>Fleet GPS and camera hardware installation support.</span></a>
-          <a class='area-link-card' href="/motive-installer-gulf-coast.html"><strong>Motive Installer</strong><span>Fleet tracking and camera hardware installation support.</span></a>
-          <a class='area-link-card' href="/gps-insight-installer-gulf-coast.html"><strong>GPS Insight Installer</strong><span>GPS tracking and fleet camera install support.</span></a>
-          <a class='area-link-card' href="/azuga-installer-gulf-coast.html"><strong>Azuga Installer</strong><span>Telematics and fleet tracking install support.</span></a>
-          <a class='area-link-card' href="/netradyne-installer-gulf-coast.html"><strong>Netradyne Installer</strong><span>Fleet camera and safety hardware install support.</span></a>
-          <a class='area-link-card' href="/powerfleet-installer-gulf-coast.html"><strong>Powerfleet Installer</strong><span>Fleet and asset tracking installation support.</span></a>
-          <a class='area-link-card' href="/teletrac-navman-installer-gulf-coast.html"><strong>Teletrac Navman Installer</strong><span>GPS and telematics hardware install support.</span></a>
-          <a class='area-link-card' href="/xirgo-installer-gulf-coast.html"><strong>Xirgo Installer</strong><span>Device installation support for Xirgo hardware.</span></a>
-          <a class='area-link-card' href="/zonar-installer-gulf-coast.html"><strong>Zonar Installer</strong><span>Fleet tracking hardware installation support.</span></a>
+          <a class='area-link-card' href="/geotab-installer-gulf-coast"><strong>Geotab Installer</strong><span>GO device and GO Focus Plus installation support.</span></a>
+          <a class='area-link-card' href="/samsara-installer-gulf-coast"><strong>Samsara Installer</strong><span>Fleet GPS and camera hardware installation support.</span></a>
+          <a class='area-link-card' href="/motive-installer-gulf-coast"><strong>Motive Installer</strong><span>Fleet tracking and camera hardware installation support.</span></a>
+          <a class='area-link-card' href="/gps-insight-installer-gulf-coast"><strong>GPS Insight Installer</strong><span>GPS tracking and fleet camera install support.</span></a>
+          <a class='area-link-card' href="/azuga-installer-gulf-coast"><strong>Azuga Installer</strong><span>Telematics and fleet tracking install support.</span></a>
+          <a class='area-link-card' href="/netradyne-installer-gulf-coast"><strong>Netradyne Installer</strong><span>Fleet camera and safety hardware install support.</span></a>
+          <a class='area-link-card' href="/powerfleet-installer-gulf-coast"><strong>Powerfleet Installer</strong><span>Fleet and asset tracking installation support.</span></a>
+          <a class='area-link-card' href="/teletrac-navman-installer-gulf-coast"><strong>Teletrac Navman Installer</strong><span>GPS and telematics hardware install support.</span></a>
+          <a class='area-link-card' href="/xirgo-installer-gulf-coast"><strong>Xirgo Installer</strong><span>Device installation support for Xirgo hardware.</span></a>
+          <a class='area-link-card' href="/zonar-installer-gulf-coast"><strong>Zonar Installer</strong><span>Fleet tracking hardware installation support.</span></a>
         </div></details>
       <p class="platform-note">Platform names and logos identify supported hardware. Contact us to confirm your device model and project requirements.</p>
     </div></section>
@@ -257,14 +307,14 @@
           <p class="lead">Explore GPS and fleet camera installation across Louisiana, Mississippi, Alabama, and the Florida Panhandle.</p>
         </div>
         <div class="area-link-grid fade-in">
-          <a class='area-link-card' href="/gps-installation-louisiana.html"><strong>GPS Installation Louisiana</strong><span>Fleet GPS and telematics installs across Louisiana.</span></a>
-          <a class='area-link-card' href="/fleet-camera-installation-louisiana.html"><strong>Camera Installation Louisiana</strong><span>Dash cam, AI camera, and fleet camera installation.</span></a>
-          <a class='area-link-card' href="/gps-installation-mississippi.html"><strong>GPS Installation Mississippi</strong><span>Mobile GPS tracker installs for Mississippi fleets.</span></a>
-          <a class='area-link-card' href="/fleet-camera-installation-mississippi.html"><strong>Camera Installation Mississippi</strong><span>Fleet camera installs for vans, trucks, and mixed fleets.</span></a>
-          <a class='area-link-card' href="/gps-installation-alabama.html"><strong>GPS Installation Alabama</strong><span>Telematics and GPS tracker installation in Alabama.</span></a>
-          <a class='area-link-card' href="/fleet-camera-installation-alabama.html"><strong>Camera Installation Alabama</strong><span>Dash camera and AI camera installs for Alabama fleets.</span></a>
-          <a class='area-link-card' href="/fleet-installation-florida-panhandle.html"><strong>Florida Panhandle Installs</strong><span>GPS, cameras, and fleet hardware across the Panhandle.</span></a>
-          <a class='area-link-card' href="/geotab-installer-gulf-coast.html"><strong>Geotab Installer Gulf Coast</strong><span>Geotab and GO Focus Plus install support.</span></a>
+          <a class='area-link-card' href="/gps-installation-louisiana"><strong>GPS Installation Louisiana</strong><span>Fleet GPS and telematics installs across Louisiana.</span></a>
+          <a class='area-link-card' href="/fleet-camera-installation-louisiana"><strong>Camera Installation Louisiana</strong><span>Dash cam, AI camera, and fleet camera installation.</span></a>
+          <a class='area-link-card' href="/gps-installation-mississippi"><strong>GPS Installation Mississippi</strong><span>Mobile GPS tracker installs for Mississippi fleets.</span></a>
+          <a class='area-link-card' href="/fleet-camera-installation-mississippi"><strong>Camera Installation Mississippi</strong><span>Fleet camera installs for vans, trucks, and mixed fleets.</span></a>
+          <a class='area-link-card' href="/gps-installation-alabama"><strong>GPS Installation Alabama</strong><span>Telematics and GPS tracker installation in Alabama.</span></a>
+          <a class='area-link-card' href="/fleet-camera-installation-alabama"><strong>Camera Installation Alabama</strong><span>Dash camera and AI camera installs for Alabama fleets.</span></a>
+          <a class='area-link-card' href="/fleet-installation-florida-panhandle"><strong>Florida Panhandle Installs</strong><span>GPS, cameras, and fleet hardware across the Panhandle.</span></a>
+          <a class='area-link-card' href="/geotab-installer-gulf-coast"><strong>Geotab Installer Gulf Coast</strong><span>Geotab and GO Focus Plus install support.</span></a>
         </div>
       </div>
     </section>
@@ -291,7 +341,7 @@
             <p class="eyebrow">Let’s plan your installation</p><h2>Tell us about your fleet.</h2>
             <p>Share your location, vehicles, and hardware. We’ll review the project and discuss scheduling and next steps. Prefer to talk? <a class="inline-phone" href="tel:5046286900">Call 504-628-6900</a>.</p>
           </div>
-          <form data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" class='quote-form' method='POST' name='quote'>
+          <form data-netlify="true" netlify-honeypot="bot-field" action="/thank-you" class='quote-form' method='POST' name='quote'>
             <input type="hidden" name="form-name" value="quote">
             <p hidden><label>Leave this field empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
             <div class="form-row">
@@ -334,7 +384,7 @@
               <textarea name="message" placeholder="City, vehicle types, device models, and preferred timing"></textarea>
             </label>
             <button class="button" type="submit">Send Project Details</button>
-            <a class='button secondary' href="/hiring-1099.html">Join as 1099</a>
+            <a class='button secondary' href="/hiring-1099">Join as 1099</a>
           </form>
         </div>
       </div>
