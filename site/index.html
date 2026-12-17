@@ -18,10 +18,11 @@
   <meta name="twitter:title" content="Tracking Plus | Telematics, GPS & Fleet Camera Installation">
   <meta name="twitter:description" content="20+ years of GPS and camera installation experience across Louisiana, Mississippi, Alabama, the Florida Panhandle, and expanding nationwide.">
   <meta name="twitter:image" content="https://trackingplus.net/truckfleet.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/truckfleet.webp" as="image" fetchpriority="high">
+  <script>document.documentElement.classList.add('has-menu');</script>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/site.js" onerror="document.documentElement.classList.remove('has-menu')"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -99,7 +100,7 @@
   ]
 }
   </script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZP81NNN777"></script>
+  <script async fetchpriority="low" src="https://www.googletagmanager.com/gtag/js?id=G-ZP81NNN777"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -107,11 +108,11 @@
     gtag("config", "G-ZP81NNN777");
   </script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
     <div class="container nav">
-      <a aria-label='Tracking Plus home' class='brand' href='/'>
+      <a class='brand' href='/'>
         <strong>Tracking Plus</strong>
         <span>Telematics installation</span>
       </a>
@@ -162,16 +163,16 @@
       <h2>Installation for the platforms you already use.</h2>
       <p class="lead">Explore GPS, camera, and telematics installation support for your fleet’s system.</p></div>
 <div class="logo-grid fade-in" aria-label="Supported telematics platforms">
-          <a class="logo-card" href="https://www.geotab.com/" target="_blank" rel="noreferrer"><img src="logos/Geotab.png" alt="Geotab"></a>
-          <a class="logo-card" href="https://www.azuga.com/" target="_blank" rel="noreferrer"><img src="logos/Azuga.png" alt="Azuga"></a>
-          <a class="logo-card" href="https://www.gpsinsight.com/" target="_blank" rel="noreferrer"><img src="logos/GPSInsight.png" alt="GPS Insight"></a>
-          <a class="logo-card" href="https://gomotive.com/" target="_blank" rel="noreferrer"><img src="logos/Motive.png" alt="Motive"></a>
-          <a class="logo-card" href="https://www.netradyne.com/" target="_blank" rel="noreferrer"><img src="logos/Netradyne.png" alt="Netradyne"></a>
-          <a class="logo-card" href="https://www.powerfleet.com/" target="_blank" rel="noreferrer"><img src="logos/Powerfleet.png" alt="Powerfleet"></a>
-          <a class="logo-card" href="https://www.samsara.com/" target="_blank" rel="noreferrer"><img src="logos/Samsara.png" alt="Samsara"></a>
-          <a class="logo-card" href="https://www.teletracnavman.com/" target="_blank" rel="noreferrer"><img src="logos/TeletracNavman.png" alt="Teletrac Navman"></a>
-          <a class="logo-card" href="https://www.xirgo.com/" target="_blank" rel="noreferrer"><img src="logos/Xirgo.png" alt="Xirgo"></a>
-          <a class="logo-card" href="https://www.zonarsystems.com/" target="_blank" rel="noreferrer"><img src="logos/Zonar.png" alt="Zonar"></a>
+          <a class="logo-card" href="https://www.geotab.com/" target="_blank" rel="noreferrer"><img src="logos/Geotab.webp" width="240" height="135" loading="lazy" decoding="async" alt="Geotab"></a>
+          <a class="logo-card" href="https://www.azuga.com/" target="_blank" rel="noreferrer"><img src="logos/Azuga.png" width="224" height="224" loading="lazy" decoding="async" alt="Azuga"></a>
+          <a class="logo-card" href="https://www.gpsinsight.com/" target="_blank" rel="noreferrer"><img src="logos/GPSInsight.png" width="284" height="178" loading="lazy" decoding="async" alt="GPS Insight"></a>
+          <a class="logo-card" href="https://gomotive.com/" target="_blank" rel="noreferrer"><img src="logos/Motive.webp" width="180" height="135" loading="lazy" decoding="async" alt="Motive"></a>
+          <a class="logo-card" href="https://www.netradyne.com/" target="_blank" rel="noreferrer"><img src="logos/Netradyne.png" width="232" height="217" loading="lazy" decoding="async" alt="Netradyne"></a>
+          <a class="logo-card" href="https://www.powerfleet.com/" target="_blank" rel="noreferrer"><img src="logos/Powerfleet.webp" width="473" height="107" loading="lazy" decoding="async" alt="Powerfleet"></a>
+          <a class="logo-card" href="https://www.samsara.com/" target="_blank" rel="noreferrer"><img src="logos/Samsara.png" width="264" height="148" loading="lazy" decoding="async" alt="Samsara"></a>
+          <a class="logo-card" href="https://www.teletracnavman.com/" target="_blank" rel="noreferrer"><img src="logos/TeletracNavman.png" width="371" height="136" loading="lazy" decoding="async" alt="Teletrac Navman"></a>
+          <a class="logo-card" href="https://www.xirgo.com/" target="_blank" rel="noreferrer"><img src="logos/Xirgo.webp" width="435" height="116" loading="lazy" decoding="async" alt="Xirgo"></a>
+          <a class="logo-card" href="https://www.zonarsystems.com/" target="_blank" rel="noreferrer"><img src="logos/Zonar.png" width="318" height="159" loading="lazy" decoding="async" alt="Zonar"></a>
         </div><details class="platform-details"><summary>Explore installation support by platform</summary><div class="area-link-grid fade-in">
           <a class='area-link-card' href="/geotab-installer-gulf-coast"><strong>Geotab Installer</strong><span>GO device and GO Focus Plus installation support.</span></a>
           <a class='area-link-card' href="/samsara-installer-gulf-coast"><strong>Samsara Installer</strong><span>Fleet GPS and camera hardware installation support.</span></a>
@@ -398,6 +399,5 @@
     </div>
   </footer>
 
-  <script src="site.js"></script>
 </body>
 </html>
