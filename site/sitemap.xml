@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://trackingplus.net/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
+  <url><loc>https://trackingplus.net/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority></url>
   <url><loc>https://trackingplus.net/gps-installation-louisiana</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
   <url><loc>https://trackingplus.net/fleet-camera-installation-louisiana</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
   <url><loc>https://trackingplus.net/gps-installation-mississippi</loc><lastmod>2026-12-17</lastmod><priority>0.85</priority></url>
@@ -18,4 +18,12 @@
   <url><loc>https://trackingplus.net/teletrac-navman-installer-gulf-coast</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://trackingplus.net/xirgo-installer-gulf-coast</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://trackingplus.net/zonar-installer-gulf-coast</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://trackingplus.net/multi-location-fleet-installation</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority></url>
+  <url><loc>https://trackingplus.net/construction-heavy-equipment-installation</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://trackingplus.net/oilfield-energy-fleet-installation</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://trackingplus.net/municipal-government-fleet-installation</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://trackingplus.net/waste-management-fleet-camera-installation</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://trackingplus.net/transportation-logistics-fleet-installation</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://trackingplus.net/utility-telecommunications-fleet-installation</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://trackingplus.net/commercial-service-fleet-installation</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
 </urlset>
